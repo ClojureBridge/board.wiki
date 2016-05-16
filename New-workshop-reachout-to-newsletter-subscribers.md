@@ -1,6 +1,6 @@
 Hello! 
 
-Previously, you signed up at clojurebridge.org to receive info about upcoming ClojureBridge workshops in your area. Thanks for that! As a reminder, ClojureBridge is a free, beginner-friendly programming workshop for women.
+Previously, you signed up at clojurebridge.org to receive news about upcoming ClojureBridge workshops in your area. Thanks for that! As a reminder, ClojureBridge is a free, beginner-friendly programming workshop for women.
 
 We’re very happy to announce that there will be a workshop in {{country | state}} soon:
 
