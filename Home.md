@@ -1,4 +1,4 @@
 Welcome to the ClojureBridge board wiki!
 
 ### Mails
-[[New workshop reachout to newsletter subscribers]]
+- [[New workshop reachout to newsletter subscribers]]
