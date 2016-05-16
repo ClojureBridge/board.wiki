@@ -8,7 +8,7 @@ We’re very happy to announce that there will be a workshop in {{country | stat
 {{Date}}  
 {{Link}}  
 
-We’d love to have you, so please check them out!
+We’d love to have you, so please check it out!  
 You can join as an attendee or help out as a coach or teaching assistant.
 
 Cheers!
