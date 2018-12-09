@@ -1,0 +1,1 @@
+This is where we'll keep the public minutes for each of the ClojureBridge Board Meetings
